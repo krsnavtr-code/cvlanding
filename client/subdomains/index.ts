@@ -35,7 +35,43 @@ import IimsrLandingPage from "./iimsr/page";
 import IimsrThankYou from "./iimsr/thank-you";
 import { metadata as iimsrMetadata } from "./iimsr/metadata";
 
+import GlaOnlineMcaPage from "./glaonlinemca/page";
+import GlaOnlineMcaThankYou from "./glaonlinemca/thank-you";
+import { metadata as glaOnlineMcaMetadata } from "./glaonlinemca/metadata";
+
+import GlaOnlineBcaPage from "./glaonlinebca/page";
+import GlaOnlineBcaThankYou from "./glaonlinebca/thank-you";
+import { metadata as glaOnlineBcaMetadata } from "./glaonlinebca/metadata";
+
+import GlaOnlineBbaPage from "./glaonlinebba/page";
+import GlaOnlineBbaThankYou from "./glaonlinebba/thank-you";
+import { metadata as glaOnlineBbaMetadata } from "./glaonlinebba/metadata";
+
+import GlaOnlineMbaPage from "./glaonlinemba/page";
+import GlaOnlineMbaThankYou from "./glaonlinemba/thank-you";
+import { metadata as glaOnlineMbaMetadata } from "./glaonlinemba/metadata";
+
 export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
+  glaonlinemba: {
+    Component: GlaOnlineMbaPage,
+    ThankYouComponent: GlaOnlineMbaThankYou,
+    metadata: glaOnlineMbaMetadata,
+  },
+  glaonlinebba: {
+    Component: GlaOnlineBbaPage,
+    ThankYouComponent: GlaOnlineBbaThankYou,
+    metadata: glaOnlineBbaMetadata,
+  },
+  glaonlinebca: {
+    Component: GlaOnlineBcaPage,
+    ThankYouComponent: GlaOnlineBcaThankYou,
+    metadata: glaOnlineBcaMetadata,
+  },
+  glaonlinemca: {
+    Component: GlaOnlineMcaPage,
+    ThankYouComponent: GlaOnlineMcaThankYou,
+    metadata: glaOnlineMcaMetadata,
+  },
   iimsr: {
     Component: IimsrLandingPage,
     ThankYouComponent: IimsrThankYou,
