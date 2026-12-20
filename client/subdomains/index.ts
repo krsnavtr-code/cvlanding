@@ -51,7 +51,70 @@ import GlaOnlineMbaPage from "./glaonlinemba/page";
 import GlaOnlineMbaThankYou from "./glaonlinemba/thank-you";
 import { metadata as glaOnlineMbaMetadata } from "./glaonlinemba/metadata";
 
+import LpuOnlineBbaPage from "./lpuonlinebba/page";
+import LpuOnlineBbaThankYou from "./lpuonlinebba/thank-you";
+import { metadata as lpuOnlineBbaMetadata } from "./lpuonlinebba/metadata";
+
+import LpuOnlineMcaPage from "./lpuonlinemca/page";
+import LpuOnlineMcaThankYou from "./lpuonlinemca/thank-you";
+import { metadata as lpuOnlineMcaMetadata } from "./lpuonlinemca/metadata";
+
+import LpuOnlineBcaPage from "./lpuonlinebca/page";
+import LpuOnlineBcaThankYou from "./lpuonlinebca/thank-you";
+import { metadata as lpuOnlineBcaMetadata } from "./lpuonlinebca/metadata";
+
+import CuOnlineMbaPage from "./cuonlinemba/page";
+import CuOnlineMbaThankYou from "./cuonlinemba/thank-you";
+import { metadata as cuOnlineMbaMetadata } from "./cuonlinemba/metadata";
+
+import CuOnlineMcaPage from "./cuonlinemca/page";
+import CuOnlineMcaThankYou from "./cuonlinemca/thank-you";
+import { metadata as cuOnlineMcaMetadata } from "./cuonlinemca/metadata";
+
+import CuOnlineBbaPage from "./cuonlinebba/page";
+import CuOnlineBbaThankYou from "./cuonlinebba/thank-you";
+import { metadata as cuOnlineBbaMetadata } from "./cuonlinebba/metadata";
+
+import CuOnlineBcaPage from "./cuonlinebca/page";
+import CuOnlineBcaThankYou from "./cuonlinebca/thank-you";
+import { metadata as cuOnlineBcaMetadata } from "./cuonlinebca/metadata";
+
 export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
+  lpuonlinebba: {
+    Component: LpuOnlineBbaPage,
+    ThankYouComponent: LpuOnlineBbaThankYou,
+    metadata: lpuOnlineBbaMetadata,
+  },
+  lpuonlinemca: {
+    Component: LpuOnlineMcaPage,
+    ThankYouComponent: LpuOnlineMcaThankYou,
+    metadata: lpuOnlineMcaMetadata,
+  },
+  lpuonlinebca: {
+    Component: LpuOnlineBcaPage,
+    ThankYouComponent: LpuOnlineBcaThankYou,
+    metadata: lpuOnlineBcaMetadata,
+  },
+  cuonlinemba: {
+    Component: CuOnlineMbaPage,
+    ThankYouComponent: CuOnlineMbaThankYou,
+    metadata: cuOnlineMbaMetadata,
+  },
+  cuonlinemca: {
+    Component: CuOnlineMcaPage,
+    ThankYouComponent: CuOnlineMcaThankYou,
+    metadata: cuOnlineMcaMetadata,
+  },
+  cuonlinebba: {
+    Component: CuOnlineBbaPage,
+    ThankYouComponent: CuOnlineBbaThankYou,
+    metadata: cuOnlineBbaMetadata,
+  },
+  cuonlinebca: {
+    Component: CuOnlineBcaPage,
+    ThankYouComponent: CuOnlineBcaThankYou,
+    metadata: cuOnlineBcaMetadata,
+  },
   glaonlinemba: {
     Component: GlaOnlineMbaPage,
     ThankYouComponent: GlaOnlineMbaThankYou,
