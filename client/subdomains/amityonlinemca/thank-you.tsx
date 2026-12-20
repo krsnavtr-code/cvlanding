@@ -27,7 +27,7 @@ export default function AmityOnlineMcaThankYou({
                 College<span className="text-[#ffd24a]">Vihar</span>
               </span>
               <span className="text-[10px] text-[#ffd24a] font-bold">
-                Authorized Admission Partner
+                Independent Counselling Platform
               </span>
             </div>
           </div>

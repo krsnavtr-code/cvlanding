@@ -3,17 +3,17 @@ import PolicyLayout from "@/app/components/policies/PolicyLayout";
 import AboutUsContent from "@/app/components/policies/AboutUsContent";
 
 export const metadata: Metadata = {
-  title: "About Us | CollegeVihar - Authorized University Admission Partner",
+  title: "About Us | CollegeVihar - Independent Educational Counselling Platform",
   description:
-    "Learn about CollegeVihar's business identity, authorized admission & marketing partnership with Online Manipal and Amity University Online, and guidance for IGNOU.",
+    "Learn about CollegeVihar's business identity and independent educational counselling services for online degree programmes.",
 };
 
 export default function AboutUsPage() {
   return (
     <PolicyLayout
       title="About CollegeVihar"
-      subtitle="Authorized University Admission Partner & Higher Education Advisory"
-      badge="Corporate Identity & Partnerships"
+      subtitle="Independent Educational Counselling Platform"
+      badge="Corporate Identity &amp; Disclosure"
     >
       <AboutUsContent />
     </PolicyLayout>

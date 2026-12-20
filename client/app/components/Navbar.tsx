@@ -33,7 +33,7 @@ export default function Navbar({
           <div className="flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
             <span>
-              CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner for {universityName}
+              CollegeVihar is an independent counselling platform and is not affiliated with any university.
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-3 text-slate-300">
@@ -58,8 +58,8 @@ export default function Navbar({
             <span className="text-xs font-bold text-slate-800 leading-tight">
               {universityName}
             </span>
-            <span className="text-[10px] font-bold text-emerald-600">
-              Authorized Admission Partner
+            <span className="text-[10px] font-bold text-slate-600">
+              Independent Counselling Platform
             </span>
           </div>
         </div>

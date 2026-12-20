@@ -12,7 +12,7 @@ export interface CompliantFooterProps {
 
 export default function CompliantFooter({
   universityName = "Online Manipal & Amity Online",
-  universityShortName = "Partner Universities",
+  universityShortName = "Explore Universities",
   programName = "Higher Education Degree Programmes",
   partnershipType = "general",
   theme = "dark",
@@ -44,18 +44,12 @@ export default function CompliantFooter({
                   ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30"
                   : "bg-emerald-50 text-emerald-800 border border-emerald-300"
               }`}>
-                {partnershipType === "manipal"
-                  ? "Authorized Admission Partner • Online Manipal"
-                  : partnershipType === "amity"
-                  ? "Authorized Admission Partner • Amity Online"
-                  : partnershipType === "ignou"
-                  ? "Independent Student Guidance Advisory"
-                  : "Authorized Higher Education Advisory"}
+                Independent Counselling Platform
               </span>
             </div>
 
             <p className={`text-xs ${isDark ? "text-slate-400" : "text-slate-600"} max-w-lg leading-relaxed`}>
-              <strong className={isDark ? "text-slate-200" : "text-slate-900"}>CollegeVihar</strong> is India&apos;s trusted educational counseling and university admissions advisory platform. We guide learners through UGC-DEB entitled online degrees with verified fee structures, zero-cost EMI assistance, and career-aligned specialisations.
+              <strong className={isDark ? "text-slate-200" : "text-slate-900"}>CollegeVihar</strong> is an independent educational counselling platform and is not affiliated with any university. We guide learners through online degree programmes with verified fee structures, EMI assistance, and career-aligned specialisations.
             </p>
 
             <div className={`pt-2 text-[11px] ${isDark ? "text-slate-400" : "text-slate-600"} space-y-1`}>
@@ -216,38 +210,24 @@ export default function CompliantFooter({
             <span>Mandatory Statutory &amp; Partnership Disclaimer:</span>
           </div>
 
-          {partnershipType === "manipal" ? (
-            <p>
-              <strong>CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner for Online Manipal (Manipal University Jaipur).</strong> This landing page is an authorized counseling and admissions information portal. We are NOT Manipal University Jaipur directly. All degrees, syllabi, fee approvals, and academic delivery are governed exclusively by Manipal University Jaipur and statutory authorities (UGC-DEB, AICTE). Manipal University Jaipur and Online Manipal logos and trademarks belong to their respective university authorities. CollegeVihar does not guarantee admission or job placement.
-            </p>
-          ) : partnershipType === "amity" ? (
-            <p>
-              <strong>CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner for Amity University Online.</strong> This landing page is an authorized counseling and admissions information portal. We are NOT Amity University directly. All degrees, syllabi, fee approvals, examinations, and accreditations (WASC, NAAC A+, UGC) are conferred solely by Amity University. Amity Online names, logos, and trademarks belong to their respective university authorities. CollegeVihar does not guarantee admission or job placement.
-            </p>
-          ) : partnershipType === "ignou" ? (
-            <p>
-              <strong>CollegeVihar is an Independent Student Counseling &amp; Career Guidance Advisory for IGNOU programmes.</strong> IGNOU (Indira Gandhi National Open University) is a central government university that does not authorize private commercial marketing agencies or franchises. This page provides prospective students with syllabus details, eligibility advice, and navigation support to the official IGNOU portal (<code className={`${isDark ? "bg-black/30 text-slate-200" : "bg-slate-200 text-slate-900 font-semibold"} px-1.5 py-0.5 rounded`}>ignou.ac.in</code>). IGNOU trademarks belong strictly to Indira Gandhi National Open University. CollegeVihar does not collect official university tuition fees or guarantee admission.
-            </p>
-          ) : (
-            <p>
-              <strong>CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner for premier accredited universities</strong> including Online Manipal (Manipal University Jaipur) and Amity University Online, and acts as an independent guidance advisory for IGNOU distance learning programmes. All academic degrees, fee structures, and course deliveries are conferred solely by the respective universities and statutory bodies (UGC-DEB). All university trademarks belong exclusively to their respective institutions.
-            </p>
-          )}
+          <p>
+            <strong>CollegeVihar is an independent counselling platform and is not affiliated with any university.</strong> This landing page provides independent educational counselling and programme information for prospective students. All degrees, syllabi, fee approvals, examinations, and accreditations are governed and conferred solely by the respective universities and statutory authorities. University names, logos, and trademarks belong to their respective owners; no endorsement is implied. CollegeVihar does not guarantee admission or job placement.
+          </p>
 
           <p className={`${isDark ? "text-slate-400" : "text-slate-600"} text-[10px]`}>
-            Statutory Notice: All university tuition fees must be deposited directly to the official accounts of the respective awarding university. CollegeVihar does not charge consultation fees to students and never collects unauthorized personal transfers.
+            Statutory Notice: All university tuition fees must be deposited directly to the official accounts of the respective awarding university. CollegeVihar offers free counselling; university fees are separate. We never collect unauthorized personal transfers.
           </p>
         </div>
 
         {/* Row 3: Bottom Copyright & Verification Line */}
         <div className={`flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 text-[11px] ${isDark ? "text-slate-400" : "text-slate-600"} text-center sm:text-left`}>
           <div>
-            © {new Date().getFullYear()} <strong className={isDark ? "text-slate-200" : "text-slate-900"}>CollegeVihar</strong>. All Rights Reserved. Operated for Higher Education Counseling &amp; University Channel Partnership.
+            © {new Date().getFullYear()} <strong className={isDark ? "text-slate-200" : "text-slate-900"}>CollegeVihar</strong>. All Rights Reserved. Independent Higher Education Counselling Platform.
           </div>
           <div className="flex items-center gap-3">
             <span className={isDark ? "text-slate-300" : "text-slate-600"}>ISO 9001:2015 Process Aligned</span>
             <span>•</span>
-            <span className={`${isDark ? "text-emerald-400" : "text-emerald-700"} font-semibold`}>100% Verified Admissions</span>
+            <span className={`${isDark ? "text-emerald-400" : "text-emerald-700"} font-semibold`}>Independent Counselling</span>
           </div>
         </div>
       </div>
